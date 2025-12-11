@@ -7,7 +7,7 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](samuelaugustoprestes@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-prestes).
 
-![Prestes01 GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=radical)
+
 
 ## Tecnologias que eu uso no meu dia
 
@@ -23,4 +23,7 @@
 </div><br/>
 
 💻 Formado em Análise e Desenvolvimento de Sistemas, apaixonado em adquirir novos conhecimentos.
+
+
+![Prestes01 GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=radical)
 
